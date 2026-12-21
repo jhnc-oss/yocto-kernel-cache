@@ -236,6 +236,7 @@
 	config = features/mac80211/mac80211.scc
 	config = features/qat/qat.scc
 	config = features/device-mapper/dm-verity.scc
+	config = features/device-mapper/dm-init.scc
 	config = features/ieee802154/ieee802154-hwsim.scc
 	config = features/ima/ima.scc
 	config = features/ima/modsign.scc
