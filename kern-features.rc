@@ -99,6 +99,7 @@
 	config = features/intel-sgx/intel-sgx.scc
 	config = features/vswitch/vswitch.scc
 	config = features/device-mapper/dm-verity.scc
+	config = features/device-mapper/dm-init.scc
 	config = features/intel-vmd/intel-vmd.scc
 	config = features/kmemcheck/kmemcheck-enable.scc
 	config = features/tmpfs/tmpfs-posix-acl.scc
